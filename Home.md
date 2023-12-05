@@ -1,8 +1,11 @@
 # Agenda for Day-1
+5th December, 2023
 
 * Introductions: 10:00 – 10:15
-    * a little about myself.
+    * A little about myself and my work.
     * Students and their area of research. Any prior programming experience?
+    * TAs introduce themselves 
+    * We plan extra tutorial hours if there is time for TAs and students.
 * Python Basics: 10:15 – 11:00
 * Break: 11:00 – 11:10
 * Numpy-01: 11:10 – 12:00
