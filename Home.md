@@ -1,3 +1,12 @@
+# Agenda for Day-2
+12th of December, 2023
+
+* Numpy: recap, questions, doubts etc. 10:00 – 10:15
+* Numpy computation. 10:15 – 11:00
+* Break. 11:00 – 11:10
+* Numpy broadcasting. 11:10 – 11:30
+* Pandas introduction. 11:30 – 12:00
+
 # Agenda for Day-1
 5th December, 2023
 
