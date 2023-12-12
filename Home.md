@@ -5,7 +5,7 @@
 * Numpy computation. 10:15 – 11:00
 * Break. 11:00 – 11:10
 * Numpy broadcasting. 11:10 – 11:30
-* Pandas introduction. 11:30 – 12:00
+* Numpy assignment. 11:30 – 12:00
 
 # Agenda for Day-1
 5th December, 2023
