@@ -1,3 +1,10 @@
+# Agenda for Day-3
+19th of December, 2023
+
+* Pandas: recap, questions
+* Pandas: working with CTD profiles, MEOP example
+* Pandas: working with tabular data, Pseudocalanus larvae example
+
 # Agenda for Day-2
 12th of December, 2023
 
