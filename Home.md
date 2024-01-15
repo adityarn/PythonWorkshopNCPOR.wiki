@@ -1,3 +1,13 @@
+# Agenda for Day-4
+15th of January, 2023
+
+* Download the latest notebooks on Xarray 10:00 -- 10:15
+* Meanwhile, go over the last assignments in Pandas 10:00 – 10:15
+* Start on 08_Xarray. 10:15 – 11:00
+* Short break for 10 mins.
+* Continue with 08_Xarray. 11:10 – 11:30
+* Introduce 09_Xarray. 11:30 – 12:00
+
 # Agenda for Day-3
 19th of December, 2023
 
